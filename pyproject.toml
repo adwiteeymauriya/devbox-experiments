@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Adwiteey Mauriya", email = "info@admin.saasfoundry.app" }
+    { name = "Adwiteey Mauriya", email = "send@amauriya.com" }
 ]
 requires-python = ">=3.12"
 dependencies = []

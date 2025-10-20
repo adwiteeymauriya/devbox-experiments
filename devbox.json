@@ -15,13 +15,15 @@
       "export GIT_AUTHOR_EMAIL='send@amauriya.com'",
       "export GIT_COMMITTER_NAME='Adwiteey Mauriya'",
       "export GIT_COMMITTER_EMAIL='send@amauriya.com'",
+      "[ -f pyproject.toml ] && uv sync",
+      "uv tool install --force --python python3.12 --with pip aider-chat@latest",
       "echo 'Welcome to devbox!' > /dev/null"
     ],
     "scripts": {
       "test": [
         "echo \"Error: no test specified\" && exit 1"
       ],
-      "aider": "uv run aider"
+      "aider": "uv run aider --config .aider.conf.yml"
     }
   }
 }

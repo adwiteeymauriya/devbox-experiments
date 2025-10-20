@@ -1,0 +1,18 @@
+version: "3"
+
+tasks:
+  aider:
+    desc: "Start Aider in watch mode"
+    cmds:
+      - uv run aider --watch .
+
+  test:
+    desc: "Run tests (if any)"
+    cmds:
+      - uv run pytest -q || true
+
+  fmt:
+    desc: "Format with black/ruff if present"
+    cmds:
+      - uv run black .
+      - uv run ruff check --fix .
